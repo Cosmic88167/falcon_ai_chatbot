@@ -10,8 +10,6 @@
 
 *🤖 "Automate tasks. Speak. Listen. Create. All in one — with FALCON."*
 
-[📺 YouTube Demo](https://youtu.be/PmVk83lAZpE) • [🐛 Report Bug](../../issues) • [💡 Request Feature](../../issues)
-
 </div>
 
 ## 🎯 Features
@@ -32,8 +30,6 @@
 🎶 Searching for music on YouTube...
 ✅ Task completed successfully!
 ```
-
-> 🎥 **YouTube demo coming soon!** [Subscribe here](#) to be notified
 
 ## 🚀 Quick Start
 
